@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "notionApi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "env": {
+        "NOTION_API_KEY": "${NOTION_API_KEY}",
+        "OPENAPI_MCP_HEADERS": "{\"Authorization\":\"Bearer ${NOTION_API_KEY}\",\"Notion-Version\":\"2022-06-28\"}"
+      }
+    },
+    "pyhub.mcptools": {
+      "command": "C:\\mcptools\\pyhub.mcptools\\pyhub.mcptools.exe",
+      "args": [
+        "run",
+        "stdio"
+      ],
+      "env": {}
+    },
+    "pdf-editor": {
+      "command": "py",
+      "args": [
+        "C:\\Users\\sdm24\\OneDrive\\바탕 화면\\학교 ppt\\pdf-mcp-server\\server.py"
+      ]
+    },
+    "hwp-server": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\sdm24\\hwp-mcp-server\\server.py"
+      ]
+    }
+  }
+}
